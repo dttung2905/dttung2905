@@ -20,7 +20,7 @@
 | **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 30 | 3 |
 |  | [Project-HAMi/KAI-resource-isolator](https://github.com/Project-HAMi/KAI-resource-isolator) | 5 | 0 |
 
-_Updated: 2026-12-16_
+_Updated: 2026-12-17_
 <!-- CONTRIBUTIONS_END -->
 
 </div>
