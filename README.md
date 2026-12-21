@@ -17,10 +17,10 @@
 |  | [kedacore/keda-docs](https://github.com/kedacore/keda-docs) | 12 | 0 |
 | **Apache Iceberg** | [apache/iceberg-go](https://github.com/apache/iceberg-go) | 32 | 0 |
 |  | [apache/terraform-provider-iceberg](https://github.com/apache/terraform-provider-iceberg) | 7 | 2 |
-| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 30 | 3 |
+| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 30 | 4 |
 |  | [Project-HAMi/KAI-resource-isolator](https://github.com/Project-HAMi/KAI-resource-isolator) | 5 | 0 |
 
-_Updated: 2026-12-20_
+_Updated: 2026-12-21_
 <!-- CONTRIBUTIONS_END -->
 
 </div>
