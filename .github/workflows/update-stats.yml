@@ -26,6 +26,7 @@ jobs:
               ("KEDA", [
                   "kedacore/keda",
                   "kedacore/keda-docs",
+                  "kedacore/charts",
               ]),
               ("Apache Iceberg", [
                   "apache/iceberg-go",
@@ -33,6 +34,7 @@ jobs:
               ]),
               ("KAI Scheduler", [
                   "kai-scheduler/KAI-Scheduler",
+                  "kai-scheduler/api",
                   "Project-HAMi/KAI-resource-isolator",
               ]),
           ]
