@@ -13,16 +13,16 @@
 <!-- CONTRIBUTIONS_START -->
 | Project | Repo | Merged | Open |
 |---------|------|-------:|-----:|
-| **KEDA** | [kedacore/keda](https://github.com/kedacore/keda) | 44 | 2 |
+| **KEDA** | [kedacore/keda](https://github.com/kedacore/keda) | 44 | 3 |
 |  | [kedacore/keda-docs](https://github.com/kedacore/keda-docs) | 12 | 0 |
 |  | [kedacore/charts](https://github.com/kedacore/charts) | 2 | 0 |
 | **Apache Iceberg** | [apache/iceberg-go](https://github.com/apache/iceberg-go) | 32 | 0 |
 |  | [apache/terraform-provider-iceberg](https://github.com/apache/terraform-provider-iceberg) | 7 | 2 |
-| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 32 | 4 |
+| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 33 | 3 |
 |  | [kai-scheduler/api](https://github.com/kai-scheduler/api) | 0 | 1 |
 |  | [Project-HAMi/KAI-resource-isolator](https://github.com/Project-HAMi/KAI-resource-isolator) | 6 | 0 |
 
-_Updated: 2026-12-31_
+_Updated: 2027-01-01_
 <!-- CONTRIBUTIONS_END -->
 
 </div>
