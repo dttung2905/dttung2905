@@ -18,11 +18,11 @@
 |  | [kedacore/charts](https://github.com/kedacore/charts) | 2 | 0 |
 | **Apache Iceberg** | [apache/iceberg-go](https://github.com/apache/iceberg-go) | 32 | 0 |
 |  | [apache/terraform-provider-iceberg](https://github.com/apache/terraform-provider-iceberg) | 7 | 2 |
-| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 33 | 3 |
+| **KAI Scheduler** | [kai-scheduler/KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler) | 33 | 4 |
 |  | [kai-scheduler/api](https://github.com/kai-scheduler/api) | 0 | 1 |
 |  | [Project-HAMi/KAI-resource-isolator](https://github.com/Project-HAMi/KAI-resource-isolator) | 6 | 0 |
 
-_Updated: 2027-01-01_
+_Updated: 2027-01-02_
 <!-- CONTRIBUTIONS_END -->
 
 </div>
